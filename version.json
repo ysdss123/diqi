@@ -1,1 +1,1 @@
-{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10101,"version":"1.1.1","notes":"工资到账只填实发工资和本月生活费，固定开支在「生活费」里预留。首页左下角可用内置键盘记一笔。","bytes":164685,"sha256":"32294944d0093710f858fd08f3fa3bfd01fa80e66796a52809b8054e58116833"}
+{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10200,"version":"1.2.0","notes":"输入工资就能看到上月结余如何平分。新增月度统计，核对余额可连续加减，撤销提示缩短到 3 秒。","bytes":168781,"sha256":"3ac19df41155b7be51a6d5ccd5489e761f6efbc45eafd6a2ec67faf11e3ec426"}
