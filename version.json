@@ -1,1 +1,1 @@
-{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10001,"version":"1.0.1","notes":"核对余额时点「＋」，微信零钱、支付宝和银行卡余额可以连续相加。优化系统更新提醒。","bytes":156491,"sha256":"c43a59b6a0c43c5cca725e938e63b3b62b7242614b85bb8c6bf7fd6e63332ebe"}
+{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10101,"version":"1.1.1","notes":"工资到账只填实发工资和本月生活费，固定开支在「生活费」里预留。首页左下角可用内置键盘记一笔。","bytes":164685,"sha256":"32294944d0093710f858fd08f3fa3bfd01fa80e66796a52809b8054e58116833"}
