@@ -1,1 +1,1 @@
-{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10300,"version":"1.3.0","notes":"「记一笔」移到正中，首页显示日均可花。发薪时能核实上月结余，记错的支出可修改或删除。新增年度统计、小金库增长曲线和享乐心愿。","bytes":181067,"sha256":"51ce73e8565614978f7393f7c3ae33c95734f0e08f9f60c52fe99e6196d4bd1d"}
+{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10400,"version":"1.4.0","notes":"新增桌面餐饮快记、分账户核对和离线版本记录。可试算心愿进度、参考生活费建议、查看存款够用几个月。日均可花不再自动上涨，月度计划取整元。","bytes":206212,"sha256":"0d7de6f4f41b574ef35a851bfb3685b172e557af7638cc61a5b325f9b53b1f3f"}
