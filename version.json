@@ -1,1 +1,1 @@
-{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10200,"version":"1.2.0","notes":"输入工资就能看到上月结余如何平分。新增月度统计，核对余额可连续加减，撤销提示缩短到 3 秒。","bytes":168781,"sha256":"3ac19df41155b7be51a6d5ccd5489e761f6efbc45eafd6a2ec67faf11e3ec426"}
+{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10300,"version":"1.3.0","notes":"「记一笔」移到正中，首页显示日均可花。发薪时能核实上月结余，记错的支出可修改或删除。新增年度统计、小金库增长曲线和享乐心愿。","bytes":181067,"sha256":"51ce73e8565614978f7393f7c3ae33c95734f0e08f9f60c52fe99e6196d4bd1d"}
