@@ -1,1 +1,1 @@
-{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10400,"version":"1.4.0","notes":"新增桌面餐饮快记、分账户核对和离线版本记录。可试算心愿进度、参考生活费建议、查看存款够用几个月。日均可花不再自动上涨，月度计划取整元。","bytes":206212,"sha256":"0d7de6f4f41b574ef35a851bfb3685b172e557af7638cc61a5b325f9b53b1f3f"}
+{"app":"diqi-android","packageName":"io.github.ysdss123.diqi","code":10401,"version":"1.4.1","notes":"总额和账户内的加减算式都会保留，点「资金组成」查看。未确认的明细可继续填写。快记支持独立图标和下拉通知，桌面没有卡片也能用。","bytes":222750,"sha256":"0490df62f96e28e97de66956edf9db8ee7aeaed3953346c9f8c6ab8b9dcac81c"}
